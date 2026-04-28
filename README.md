@@ -1,1 +1,1 @@
-# basic-reinforcement-learning
+# reinforcement-learning
